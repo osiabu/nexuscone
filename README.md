@@ -171,7 +171,7 @@ If you do not need tamper-evidence and a regular log file is fine for your case,
 
 ## Production usage
 
-Nexuscone is the extracted core of the audit chain that runs inside Metacarpal (the accountability-first autonomous-agent operating system this library was extracted from, serving both personal and enterprise use on a single auditable spine) and the Aperintel AI Gateway (the Aperintel multi-model router with a 4-provider fallback chain and per-request audit logging). The Aperintel governance product Hyperaxis is built on the same primitive. Hyperaxis treats Nexuscone as its open-core dependency and adds three product surfaces for regulated AI deployments: Discover (AI inventory and risk mapping), Govern (policy enforcement and human-in-the-loop approvals), and Sign (cryptographic accountability and regulator-facing evidence packs for the FCA, EU AI Act Article 12, and NHS DSPT).
+Nexuscone is the extracted core of the audit chain that runs inside Metacarpal (the accountability-first autonomous-agent operating system this library was extracted from, serving both personal and enterprise use on a single auditable spine) and the Aperintelligence AI Gateway (the Aperintelligence multi-model router with a 4-provider fallback chain and per-request audit logging). The Aperintelligence governance product Hyperaxis is built on the same primitive. Hyperaxis treats Nexuscone as its open-core dependency and adds three product surfaces for regulated AI deployments: Discover (AI inventory and risk mapping), Govern (policy enforcement and human-in-the-loop approvals), and Sign (cryptographic accountability and regulator-facing evidence packs for the FCA, EU AI Act Article 12, and NHS DSPT).
 
 ## Roadmap
 
@@ -201,4 +201,4 @@ Apache 2.0. See [LICENSE](LICENSE).
 
 ## About
 
-Built by [Aperintelligence](https://aperintel.com). Nexuscone is the open-core audit primitive underneath the Aperintelligence governance product family. More at [aperintel.com](https://aperintel.com).
+Built by [Aperintelligence](https://www.aperintelligence.com). Nexuscone is the open-core audit primitive underneath the Aperintelligence governance product family. More at [aperintelligence.com](https://www.aperintelligence.com).
