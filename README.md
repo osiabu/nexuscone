@@ -5,7 +5,7 @@ Tamper-evident append-only audit ledger with a SHA-256 hash chain and optional E
 [![PyPI](https://img.shields.io/pypi/v/nexuscone.svg)](https://pypi.org/project/nexuscone/)
 [![Python](https://img.shields.io/pypi/pyversions/nexuscone.svg)](https://pypi.org/project/nexuscone/)
 [![Downloads](https://img.shields.io/pypi/dm/nexuscone.svg)](https://pypi.org/project/nexuscone/)
-[![CI](https://github.com/aperintel/nexuscone/actions/workflows/ci.yml/badge.svg)](https://github.com/aperintel/nexuscone/actions/workflows/ci.yml)
+[![CI](https://github.com/Aperintelligence/nexuscone/actions/workflows/ci.yml/badge.svg)](https://github.com/Aperintelligence/nexuscone/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green.svg)](LICENSE)
 [![Typed](https://img.shields.io/badge/typed-mypy%20strict-blue)](https://mypy-lang.org/)
 
@@ -15,7 +15,7 @@ Nexuscone is a small, dependency-light Python library that writes every audit ev
 
 From v0.2.0, the chain head can be anchored periodically to Bitcoin's blockchain through OpenTimestamps, and in parallel to a regulator-friendly RFC 3161 Time-Stamp Authority, so the integrity proof no longer rests on trusting Aperintelligence or any single party but on Bitcoin's proof-of-work and a signed TSA token. A small set of optional witnesses can also sign the chain head between Bitcoin confirmations to close the confirmation gap.
 
-This is the package extracted from the audit ledger that ships inside Metacarpal (an accountability-first autonomous-agent operating system designed to be auditable to a regulator) and the Aperintelligence AI Gateway (a multi-model AI router with a cryptographic audit chain on every request). It is the same chain logic, generalised into a standalone library so anyone building governance-first AI infrastructure can drop it into their stack without rebuilding the cryptographic primitives.
+This is the audit ledger chain logic, generalised into a standalone library so anyone building governance-first AI infrastructure can drop it into their stack without rebuilding the cryptographic primitives.
 
 ## Install
 
@@ -171,7 +171,7 @@ If you do not need tamper-evidence and a regular log file is fine for your case,
 
 ## Production usage
 
-Nexuscone is the extracted core of the audit chain that runs inside Metacarpal (the accountability-first autonomous-agent operating system this library was extracted from, serving both personal and enterprise use on a single auditable spine) and the Aperintelligence AI Gateway (the Aperintelligence multi-model router with a 4-provider fallback chain and per-request audit logging). The Aperintelligence governance product Hyperaxis is built on the same primitive. Hyperaxis treats Nexuscone as its open-core dependency and adds three product surfaces for regulated AI deployments: Discover (AI inventory and risk mapping), Govern (policy enforcement and human-in-the-loop approvals), and Sign (cryptographic accountability and regulator-facing evidence packs for the FCA, EU AI Act Article 12, and NHS DSPT).
+The Aperintelligence governance product Hyperaxis is built on Nexuscone. Hyperaxis treats Nexuscone as its open-core dependency and adds three product surfaces for regulated AI deployments: Discover (AI inventory and risk mapping), Govern (policy enforcement and human-in-the-loop approvals), and Sign (cryptographic accountability and regulator-facing evidence packs for the FCA, EU AI Act Article 12, and NHS DSPT).
 
 ## Roadmap
 
@@ -180,7 +180,7 @@ v0.3.x targets AWS-native deployment as a first-class path: a public ECR contain
 ## Local development
 
 ```bash
-git clone https://github.com/aperintel/nexuscone.git
+git clone https://github.com/Aperintelligence/nexuscone.git
 cd nexuscone
 pip install -e ".[dev]"
 pytest tests/ -v
